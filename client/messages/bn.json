@@ -1,0 +1,22 @@
+{
+  "Navigation": {
+    "home": "হোম",
+    "technology": "প্রযুক্তি",
+    "design": "নকশা",
+    "signIn": "সাইন ইন করুন",
+    "aboutUs": "আমাদের সম্পর্কে",
+    "contactUs": "যোগাযোগ করুন"
+  },
+  "Footer": {
+    "joinNewsletter": "আমাদের নিউজলেটারে যোগ দিন",
+    "subscribeButton": "সাবস্ক্রাইব করুন",
+    "allRightsReserved": "সর্বস্বত্ব সংরক্ষিত।"
+  },
+  "Buttons": {
+    "postComment": "মন্তব্য পোস্ট করুন",
+    "readFullBlog": "সম্পূর্ণ ব্লগ পড়ুন"
+  },
+  "General": {
+    "searchPlaceholder": "সমস্ত ব্লগ, গাইড এবং রিসোর্স অনুসন্ধান করুন..."
+  }
+}

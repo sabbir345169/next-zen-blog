@@ -1,0 +1,22 @@
+{
+  "Navigation": {
+    "home": "Accueil",
+    "technology": "Technologie",
+    "design": "Conception",
+    "signIn": "S'identifier",
+    "aboutUs": "À propos de nous",
+    "contactUs": "Nous contacter"
+  },
+  "Footer": {
+    "joinNewsletter": "Rejoignez notre newsletter",
+    "subscribeButton": "S'abonner",
+    "allRightsReserved": "Tous droits réservés."
+  },
+  "Buttons": {
+    "postComment": "Publier le commentaire",
+    "readFullBlog": "Lire le blog complet"
+  },
+  "General": {
+    "searchPlaceholder": "Rechercher tous les blogs, guides et ressources..."
+  }
+}
